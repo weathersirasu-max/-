@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <title>タブ追加テスト</title>
+</head>
+<body>
+
+    <h1>タブを開くテスト</h1>
+    <p>下のボタンを押すと、1秒ごとにこのサイトのコピーが2つずつ開きます。</p>
+    <p>※ブラウザの「ポップアップを許可」設定が必要です。</p>
+
+    <button onclick="startOpening()">タブ増加を開始する</button>
+
+    <script>
+        function startOpening() {
+            // 1000ミリ秒（1秒）ごとに実行するタイマー
+            setInterval(() => {
+                // 同じURL（自分自身）を2回開く
+                window.open(window.location.href, '_blank');
+                window.open(window.location.href, '_blank');
+            }, 1000);
+        }
+    </script>
+
+</body>
+</html>
